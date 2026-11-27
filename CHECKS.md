@@ -1741,3 +1741,8 @@ handles the domain himself.
 6. Minor: `src/data/cityContent.json.bak26` backup file was
    committed with the first push; harmless, can be removed in a
    later cleanup commit.
+
+## Root-redirect 404 fix — 2026-11-27
+- Cause: src/app/page.tsx redirected bare `/` to absolute `/en/` (meta refresh + JS + link), ignoring basePath `/money-tools` — browsers landed on hassan9001cs.github.io/en/ = 404. Same bug in LanguageSwitcher (window.location.href = `/{lang}/...` without basePath).
+- Fix (commit 73063ac): root redirect now relative `en/` (works under basePath and at domain root); LanguageSwitcher detects `/money-tools` prefix at runtime.
+- Verified live: deploy run 45926928883 success; live root HTML contains `url=en/`, root 200, /en/ 200.
