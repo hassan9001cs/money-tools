@@ -1623,3 +1623,121 @@ Scope: three small asset tasks only. No deployment, no calculator, canonical or 
 - The one-off injection/validation script is at
   `/tmp/translate_tool_body.py` (not in the repo); key counts and the
   validation rules are recorded above.
+
+## Remaining work — 2026-11-27
+
+Everything that could be done without a domain is now done. Hassan
+handles the domain himself.
+
+### 1. og:image + llms.txt + sitemap lastmod (done, verified)
+- `public/og-image.png` (1200×630, 34,253 bytes, PIL 10.2.0, DejaVu
+  Sans): navy #0b2239, emerald accent, "Money Tools" + "Free
+  calculators for freelancers & small businesses" + "INTEREST-FREE •
+  NO SIGN-UP". Wired into `src/app/[lang]/layout.tsx`
+  `generateMetadata()`: `openGraph.images`
+  (https://example.com/og-image.png, 1200×630, alt text) +
+  `twitter.card: "summary_large_image"`. Tool pages inherit it
+  (they set only title/description/alternates). Verified in built
+  HTML of /en/ and /de/salary-to-hourly/ (og:image, width, height,
+  alt, twitter:image, twitter:card all present) and live
+  (https://hassan9001cs.github.io/money-tools/og-image.png → 200).
+- `public/llms.txt` (1,465 bytes) and `public/llms-full.txt`
+  (3,271 bytes): brand, description, links to home, all 10 tools,
+  locations hub, legal pages (llms.txt); all 10 tools with one-line
+  descriptions from the English dictionary `tool.*.lede` strings +
+  581 cities / 35 countries note (llms-full.txt). Both 200 in out/
+  and live.
+- `scripts/generate-sitemap.mjs`: fixed `LASTMOD = "2026-11-25"` →
+  `new Date().toISOString().slice(0, 10)` (build date, UTC).
+  Rebuilt sitemap-en.xml: all 6,792 `<lastmod>` are 2026-11-27;
+  sitemap index: all 7 are 2026-11-27.
+
+### 2. Tool-body translation (done, verified)
+- Method + worked-example text for all 10 tools × all 6 non-English
+  locales (de/fr/es/it/pt/ar) = 60 pages. 54 new
+  `body.{slug}.method.*/.example.*` keys per locale; all 7
+  dictionaries now 301 keys (was 247). `body()` helper in
+  `src/components/tool-content.tsx` reads them via `t()` (English
+  fallback); shared `Content` component covers base + tool×location
+  pages. Numbers byte-identical to English in every locale
+  (script-checked number-token multisets, 0 differences, except two
+  documented Arabic dual word-forms). FAQ JSON-LD stays English by
+  design. Verified: /de/salary-to-hourly/ ("Wie die Berechnung
+  funktioniert", "$30.00 pro Stunde"), /ar/zakat-calculator/,
+  /fr/freelance-hourly-rate/ ("$54.56 par heure"); English-leakage
+  grep over all 60 pages (20 probe sentences): 0 hits. Still
+  English by design: calculator labels/inputs/results,
+  Limitations/Tips callouts, Sources lines. Translations were
+  agent-written, not native-speaker-checked — a human read-through
+  of the 6 locales (especially Arabic + Zakat wording) is advisable
+  before launch.
+
+### 3. Deploy — LIVE on GitHub Pages (2026-11-27)
+- New repo created: https://github.com/hassan9001cs/money-tools
+  (public, commit 227f978, 79 files; source only — `out/`,
+  `node_modules/`, `.next/`, `tmp/` gitignored). `gh` authed as
+  hassan9001cs; repo name `money-tools` was free (RDAP-style check:
+  GitHub API returned 404 before creation).
+- Project site, so `next.config.js` now sets
+  `basePath: '/money-tools'` + `assetPrefix: '/money-tools/'`
+  (remove both when the custom domain is attached — noted in the
+  config comment). The deploy workflow
+  (`.github/workflows/deploy.yml`, Node 20, `npm ci`, `npm run
+  build`, upload-pages-artifact) needed no change.
+- Pages enabled via API: build_type `workflow`, public, HTTPS
+  enforced. First Actions run 45925147502: **success**. Live:
+  https://hassan9001cs.github.io/money-tools/
+- Live verification (curl): `/` 200, `/en/` 200,
+  `/en/salary-to-hourly/` 200, `/en/locations/uk/london/` 200,
+  `/en/salary-to-hourly/in/uk/london/` 200, `/robots.txt` 200,
+  `/llms.txt` 200, `/llms-full.txt` 200, `/og-image.png` 200,
+  `/sitemap.xml` 200, `/sitemap-en.xml` 200, `/xx/` 404.
+  `noindex, nofollow` present in live HTML; live `robots.txt` is
+  `Disallow: /` (build-phase protection intact). Live tool page
+  carries og:image + `$30.00` default.
+- Note: canonicals/sitemap still use the `https://example.com`
+  placeholder (correct for now — real domain comes later); the
+  GitHub workflow log shows a Node 20 deprecation warning only
+  (actions/deploy-pages@v4 forced onto Node 24) — harmless.
+
+### 4. Final re-verification (after everything, local build)
+- `npm run build`: **exit 0, ~2m23s**. `out/` **696 MB**,
+  **10,587 HTML files**. First Load JS 103–115 kB/page.
+- Defaults unchanged in built HTML: SE tax **$14,129.55**, salary
+  **$30.00/hr**, Zakat **$275.00**, GPA **3.70**, paycheck take-home
+  **$4,199.17/mo**.
+- Canonicals still single-prefixed (spot-checked):
+  `/en/locations/uk/london/` →
+  `https://example.com/en/locations/uk/london/`;
+  `/de/locations/uk/london/` →
+  `https://example.com/de/locations/uk/london/`.
+- Internal link check on rebuilt out/: **535,144 href/src
+  checked, 0 broken** (basePath-prefixed links resolved).
+- `out/og-image.png` (1200×630), `out/llms.txt`,
+  `out/llms-full.txt` present; sitemap lastmod all 2026-11-27.
+- `git status` clean after the build (no source drift).
+
+### Still outstanding (needs Hassan / launch time)
+1. **Domain (Hassan's job):** choose + buy (e.g.
+   myfreelancetools.com, RDAP-free 26 Nov 2026), attach to GitHub
+   Pages as custom domain, then remove `basePath`/`assetPrefix`
+   from `next.config.js`, replace `https://example.com` in layout /
+   sitemap / robots / llms.txt / og:image metadata, replace
+   `hello@example.com` with a real contact email, put the real
+   AdSense pub-ID in `ads.txt`, flip `robots.txt` to Allow, remove
+   the `noindex` meta in `src/app/layout.tsx`, submit the sitemap
+   in Search Console, then apply for AdSense.
+2. **Real-device checks:** PDF button click + full visual check
+   (phone/desktop, Arabic RTL, dark mode) — VM browser cannot do
+   this; Hassan's device is the practical place.
+3. **Rates re-check before launch** (monthly after): exchange
+   rates (26 Nov 2026) and Zakat metal prices ($115/g gold,
+   $1.33/g silver) go stale; static export cannot fetch live rates.
+4. **Translations:** human read-through of the 6 locales
+   (especially Arabic + Zakat wording) before launch.
+5. **Same-country tool×city pages still 0.97–0.98 similar**
+   (Lyon–Paris etc.) — shared currency/tax/salary; only city name
+   + one note differ. Cross-country pairs ~0.90.
+6. Minor: `src/data/cityContent.json.bak26` backup file was
+   committed with the first push; harmless, can be removed in a
+   later cleanup commit.
