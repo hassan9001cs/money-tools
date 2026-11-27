@@ -98,6 +98,19 @@ img, svg, table { max-width: 100%; }
   color: #fff; font-size: 1.05rem; font-weight: 800; flex: none;
 }
 .header-actions { display: flex; align-items: center; gap: .5rem; min-width: 0; }
+/* Language switcher: one row, never wraps (it had no CSS at all, so the
+ * globe sat above the dropdown and the header broke on phones). */
+.lang-switcher {
+  display: inline-flex; align-items: center; gap: .35rem; flex: none;
+  white-space: nowrap;
+}
+.lang-switcher select {
+  font: inherit; font-size: .88rem; font-weight: 600; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 999px; padding: .4rem .45rem; max-width: 9rem;
+  cursor: pointer; text-overflow: ellipsis;
+}
+.lang-switcher select:hover { border-color: var(--accent); }
 .main-nav { display: flex; gap: .15rem; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
 .main-nav::-webkit-scrollbar { display: none; }
 .main-nav a { color: var(--muted); font-size: .93rem; font-weight: 600; padding: .45rem .7rem; border-radius: 999px; white-space: nowrap; }
@@ -258,6 +271,14 @@ img, svg, table { max-width: 100%; }
   .calculator, .content-section { padding: 1.25rem; }
   .result-big { font-size: 2.1rem; }
   .main-nav a { padding: .4rem .55rem; }
+  /* Header on phones: one tight row — smaller brand, no globe icon,
+   * compact language select, icon-only theme button. */
+  .header-inner { padding: .55rem .8rem; gap: .5rem; }
+  .brand { font-size: 1.05rem; gap: .45rem; }
+  .lang-globe { display: none; }
+  .lang-switcher select { max-width: 6.5rem; font-size: .85rem; padding: .35rem .4rem; }
+  .theme-toggle { padding: .45rem .55rem; }
+  .theme-toggle-label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

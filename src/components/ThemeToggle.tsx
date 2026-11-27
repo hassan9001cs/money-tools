@@ -33,7 +33,8 @@ export default function ThemeToggle() {
       aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
       aria-pressed={theme === "dark"}
     >
-      {theme === "dark" ? "Light mode" : "Dark mode"}
+      <span aria-hidden="true">{theme === "dark" ? "☀️" : "🌙"}</span>{" "}
+      <span className="theme-toggle-label">{theme === "dark" ? "Light mode" : "Dark mode"}</span>
     </button>
   );
 }

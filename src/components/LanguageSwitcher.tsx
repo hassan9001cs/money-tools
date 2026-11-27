@@ -12,7 +12,7 @@ export default function LanguageSwitcher({ lang }: { lang: string }) {
   const rest = isLocale(parts[0] ?? "") ? parts.slice(1) : parts;
   return (
     <label className="lang-switcher" aria-label="Language">
-      <span aria-hidden="true">🌐</span>
+      <span className="lang-globe" aria-hidden="true">🌐</span>
       <select
         aria-label="Language"
         value={isLocale(lang) ? lang : "en"}
