@@ -18,7 +18,12 @@ export default function LanguageSwitcher({ lang }: { lang: string }) {
         value={isLocale(lang) ? lang : "en"}
         onChange={(e) => {
           const next = e.target.value as Locale;
-          window.location.href = `/${next}${rest.length ? "/" + rest.join("/") : "/"}`;
+          // Keep the /money-tools basePath when deployed as a GitHub Pages
+          // project site; at the custom-domain root there is no prefix.
+          const base = window.location.pathname.startsWith("/money-tools/")
+            ? "/money-tools"
+            : "";
+          window.location.href = `${base}/${next}${rest.length ? "/" + rest.join("/") : "/"}`;
         }}
       >
         {LOCALES.map((l) => (

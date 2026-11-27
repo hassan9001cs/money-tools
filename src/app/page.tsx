@@ -7,14 +7,16 @@ import { useEffect } from "react";
 // (plus a meta refresh for no-JS visitors).
 export default function RootRedirect() {
   useEffect(() => {
-    window.location.replace("/en/");
+    // Relative target: works under the /money-tools basePath on GitHub
+    // Pages AND at the domain root once the custom domain is attached.
+    window.location.replace("en/");
   }, []);
   return (
     <main className="container" style={{ paddingTop: "3rem" }}>
-      <meta httpEquiv="refresh" content="0; url=/en/" />
+      <meta httpEquiv="refresh" content="0; url=en/" />
       <h1>Money Tools</h1>
       <p>
-        Redirecting to the English site… <a href="/en/">Continue to /en/</a>
+        Redirecting to the English site… <a href="en/">Continue to /en/</a>
       </p>
     </main>
   );
