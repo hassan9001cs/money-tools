@@ -1,0 +1,39 @@
+# Money Tools — full listing
+
+> Free, interest-free money calculators for freelancers and small businesses. No sign-up, no account, nothing uploaded. All calculators run in the browser; results are estimates, not financial advice.
+
+<!-- TODO (before launch): replace https://example.com with the real custom domain. -->
+
+## Home
+
+- [Money Tools](https://example.com/en/) — all 10 calculators, in 7 languages (English, German, French, Spanish, Italian, Portuguese, Arabic).
+
+## Calculators
+
+- [Salary to Hourly Calculator](https://example.com/en/salary-to-hourly/) — Convert an annual salary to an hourly, daily, weekly or monthly rate, with paid time off, overtime and a side-by-side comparison of two jobs.
+- [Freelance Hourly Rate Calculator](https://example.com/en/freelance-hourly-rate/) — Work backwards from the income you want to the hourly rate you must charge, after business expenses, non-billable time and platform fees.
+- [Self-Employment Tax Calculator 2026](https://example.com/en/self-employment-tax-calculator/) — Work out US federal self-employment tax for 2026 (15.3% on 92.35% of net profit), with the Social Security wage base, quarterly estimated payments and the amount to set aside from every payment.
+- [Paycheck Calculator](https://example.com/en/paycheck-calculator/) — Estimate US take-home pay from gross pay, filing status, pay frequency and state; federal tax, Social Security and Medicare included.
+- [Invoice Generator](https://example.com/en/invoice-generator/) — Create a professional invoice in the browser and download it as a PDF. No sign-up, no account, nothing uploaded.
+- [Break-Even Calculator](https://example.com/en/break-even-calculator/) — Find how many units you must sell, and how much revenue you need, to cover your fixed and variable costs.
+- [Profit Margin Calculator](https://example.com/en/profit-margin-calculator/) — Work out margin, markup and the price you need, with Etsy, Amazon and eBay fee modes so you see what you actually keep.
+- [Zakat Calculator](https://example.com/en/zakat-calculator/) — Calculate 2.5% Zakat on cash, savings, gold, silver, business stock and investments, with a gold or silver nisab, hawl, Fitrana and a downloadable PDF record.
+- [Percentage Calculator](https://example.com/en/percentage-calculator/) — What is X% of Y, percentage increase and decrease, and discount prices, instantly.
+- [GPA Calculator](https://example.com/en/gpa-calculator/) — Calculate semester and cumulative GPA, weighted and unweighted, on a 4.0 or 5.0 scale, plus a goal-GPA solver for the grade you need this semester.
+
+## Locations
+
+- [Locations hub](https://example.com/en/locations/) — every calculator adapted by city and country.
+- Location pages cover 581 cities in 35 countries, with local notes, local-currency examples and country salary figures (illustrative, dated 26 November 2026).
+- Tool-by-location pages (for example https://example.com/en/salary-to-hourly/in/united-states/new-york/) exist for the English locale.
+
+## About
+
+- [About](https://example.com/en/about/)
+- [Privacy Policy](https://example.com/en/privacy/)
+- [Terms](https://example.com/en/terms/)
+- [Contact](https://example.com/en/contact/)
+
+## Short index
+
+- [llms.txt](https://example.com/llms.txt)

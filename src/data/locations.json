@@ -1,0 +1,284 @@
+{
+  "site": "Money Tools",
+  "source": "Location list (countries, slugs, city names) taken from Swavent's live English sitemap (swavent.com/sitemap-en.xml, first service block, 2026-11-25). City display names are the standard English names for those slugs; slugify() in locations.ts reproduces the sitemap slugs exactly. France lists Saint-Denis twice in Swavent's source data file; it is listed once here, so France has 52 unique cities and the total is 581 unique (country, city) pairs.",
+  "countries": [
+    {
+      "slug": "usa",
+      "country": "United States",
+      "tier": 1,
+      "cities": ["New York", "Los Angeles", "Chicago", "Houston", "Phoenix", "Philadelphia", "San Antonio", "San Diego", "Dallas", "San Jose", "Austin", "Jacksonville", "Fort Worth", "Columbus", "Charlotte", "San Francisco", "Indianapolis", "Seattle", "Denver", "Washington", "Boston", "El Paso", "Nashville", "Detroit", "Oklahoma City", "Portland", "Las Vegas", "Memphis", "Louisville", "Baltimore", "Milwaukee", "Albuquerque", "Tucson", "Fresno", "Sacramento", "Kansas City", "Mesa", "Atlanta", "Omaha", "Colorado Springs", "Raleigh", "Long Beach", "Virginia Beach", "Miami", "Oakland", "Minneapolis", "Tulsa", "Wichita", "New Orleans", "Arlington", "Tampa", "Honolulu"]
+    },
+    {
+      "slug": "uk",
+      "country": "United Kingdom",
+      "tier": 1,
+      "cities": ["London", "Birmingham", "Manchester", "Glasgow", "Leeds", "Liverpool", "Newcastle upon Tyne", "Sheffield", "Belfast", "Bristol", "Nottingham", "Southampton", "Portsmouth", "Leicester", "Edinburgh", "Cardiff", "Coventry", "Bradford", "Wakefield", "Sunderland", "Aberdeen", "Plymouth", "Stoke-on-Trent", "Wolverhampton", "Derby", "Swansea", "Salford", "Westminster", "York", "Peterborough", "Dundee", "Lancaster", "Oxford", "Newport", "Preston", "St Albans", "Norwich", "Chester", "Cambridge", "Exeter", "Gloucester", "Worcester", "Winchester", "Carlisle", "Durham"]
+    },
+    {
+      "slug": "canada",
+      "country": "Canada",
+      "tier": 1,
+      "cities": ["Toronto", "Montreal", "Vancouver", "Calgary", "Edmonton", "Ottawa", "Winnipeg", "Quebec City", "Hamilton", "Brampton", "Surrey", "Mississauga", "Halifax", "Laval", "London", "Markham", "Vaughan", "Gatineau", "Saskatoon", "Kitchener", "Windsor", "Regina", "Richmond", "Oakville", "Burlington", "Greater Sudbury", "Sherbrooke", "Oshawa", "Saguenay", "Levis", "Barrie", "Abbotsford", "St. Catharines", "Trois-Rivieres", "Cambridge", "Kingston", "Guelph", "Coquitlam", "Burnaby", "Thunder Bay", "Saint John", "Kelowna"]
+    },
+    {
+      "slug": "germany",
+      "country": "Germany",
+      "tier": 1,
+      "cities": ["Berlin", "Hamburg", "Munich", "Cologne", "Frankfurt", "Stuttgart", "Dusseldorf", "Dortmund", "Essen", "Leipzig", "Bremen", "Dresden", "Hanover", "Nuremberg", "Duisburg", "Bochum", "Wuppertal", "Bielefeld", "Bonn", "Munster", "Karlsruhe", "Mannheim", "Augsburg", "Wiesbaden", "Gelsenkirchen", "Monchengladbach", "Braunschweig", "Chemnitz", "Kiel", "Aachen", "Halle", "Magdeburg", "Freiburg", "Krefeld", "Lubeck", "Oberhausen", "Erfurt", "Mainz", "Rostock", "Kassel", "Hagen", "Hamm", "Saarbrucken", "Potsdam", "Ludwigshafen", "Oldenburg", "Leverkusen", "Osnabruck", "Solingen", "Heidelberg", "Herne", "Neuss", "Darmstadt"]
+    }
+,
+    {
+      "slug": "australia",
+      "country": "Australia",
+      "tier": 1,
+      "cities": ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Gold Coast", "Newcastle", "Canberra", "Sunshine Coast", "Wollongong", "Geelong", "Hobart", "Townsville", "Cairns", "Toowoomba", "Darwin", "Ballarat", "Bendigo", "Albury", "Launceston", "Mackay", "Rockhampton", "Bunbury", "Coffs Harbour", "Bundaberg", "Wagga Wagga", "Hervey Bay", "Mildura", "Shepparton", "Port Macquarie", "Tamworth", "Orange", "Dubbo", "Geraldton", "Bathurst", "Kalgoorlie", "Warrnambool", "Albany", "Alice Springs"]
+    },
+    {
+      "slug": "france",
+      "country": "France",
+      "tier": 1,
+      "cities": ["Paris", "Marseille", "Lyon", "Toulouse", "Nice", "Nantes", "Strasbourg", "Montpellier", "Bordeaux", "Lille", "Rennes", "Reims", "Le Havre", "Saint-Etienne", "Toulon", "Grenoble", "Dijon", "Angers", "Nimes", "Villeurbanne", "Saint-Denis", "Le Mans", "Aix-en-Provence", "Clermont-Ferrand", "Brest", "Limoges", "Tours", "Amiens", "Perpignan", "Metz", "Besancon", "Boulogne-Billancourt", "Orleans", "Mulhouse", "Rouen", "Caen", "Argenteuil", "Saint-Paul", "Montreuil", "Nancy", "Roubaix", "Tourcoing", "Nanterre", "Avignon", "Vitry-sur-Seine", "Creteil", "Dunkirk", "Poitiers", "Asnieres-sur-Seine", "Versailles", "Colombes", "Aubervilliers"]
+    },
+    {
+      "slug": "italy",
+      "country": "Italy",
+      "tier": 1,
+      "cities": ["Rome", "Milan", "Naples", "Turin", "Palermo", "Genoa", "Bologna", "Florence", "Bari", "Catania", "Venice", "Verona", "Messina", "Padua", "Trieste", "Taranto", "Brescia", "Parma", "Prato", "Modena", "Reggio Calabria", "Reggio Emilia", "Perugia", "Ravenna", "Livorno", "Cagliari", "Foggia", "Rimini", "Salerno", "Ferrara", "Sassari", "Latina", "Giugliano in Campania", "Monza", "Siracusa", "Bergamo", "Pescara", "Trento", "Forli", "Vicenza"]
+    },
+    {
+      "slug": "spain",
+      "country": "Spain",
+      "tier": 1,
+      "cities": ["Madrid", "Barcelona", "Valencia", "Seville", "Zaragoza", "Malaga", "Murcia", "Palma", "Las Palmas", "Bilbao", "Alicante", "Cordoba", "Valladolid", "Vigo", "Gijon", "L'Hospitalet de Llobregat", "Vitoria-Gasteiz", "A Coruna", "Granada", "Elche", "Oviedo", "Badalona", "Cartagena", "Terrassa", "Jerez de la Frontera", "Sabadell", "Santa Cruz de Tenerife", "Pamplona", "Almeria", "Fuenlabrada", "Alcala de Henares", "Leganes", "San Sebastian", "Getafe", "Burgos", "Santander", "Albacete", "Castellon"]
+    }
+,
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "tier": 1,
+      "cities": ["Amsterdam", "Rotterdam", "The Hague", "Utrecht", "Eindhoven", "Tilburg", "Groningen", "Almere", "Breda", "Nijmegen", "Apeldoorn", "Haarlem", "Enschede", "Arnhem", "Amersfoort", "Zaanstad", "Den Bosch", "Haarlemmermeer", "Zwolle", "Zoetermeer", "Leiden", "Leeuwarden", "Dordrecht", "Maastricht"]
+    },
+    {
+      "slug": "sweden",
+      "country": "Sweden",
+      "tier": 1,
+      "cities": ["Stockholm", "Gothenburg", "Malmo", "Uppsala", "Vasteras", "Orebro", "Linkoping", "Helsingborg", "Jonkoping", "Norrkoping", "Lund", "Umea", "Gavle", "Boras", "Sodertalje", "Eskilstuna", "Halmstad", "Vaxjo"]
+    },
+    {
+      "slug": "russia",
+      "country": "Russia",
+      "tier": 1,
+      "cities": ["Moscow", "Saint Petersburg", "Novosibirsk", "Yekaterinburg", "Kazan", "Nizhny Novgorod", "Chelyabinsk", "Samara", "Omsk", "Rostov-on-Don", "Ufa", "Krasnoyarsk", "Voronezh", "Perm", "Volgograd", "Krasnodar", "Saratov", "Tyumen", "Tolyatti", "Izhevsk", "Barnaul", "Ulyanovsk", "Irkutsk", "Khabarovsk", "Yaroslavl", "Vladivostok", "Makhachkala", "Tomsk", "Orenburg", "Kemerovo", "Novokuznetsk", "Ryazan", "Astrakhan", "Naberezhnye Chelny", "Penza", "Lipetsk", "Kirov", "Cheboksary", "Tula", "Kaliningrad", "Balashikha", "Kursk", "Stavropol", "Ulan-Ude", "Sevastopol", "Tver", "Magnitogorsk", "Sochi", "Ivanovo", "Bryansk", "Belgorod"]
+    },
+    {
+      "slug": "belgium",
+      "country": "Belgium",
+      "tier": 2,
+      "cities": ["Brussels", "Antwerp", "Ghent", "Charleroi", "Liege", "Bruges"]
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "tier": 2,
+      "cities": ["Warsaw", "Krakow", "Lodz", "Wroclaw", "Poznan", "Gdansk"]
+    },
+    {
+      "slug": "switzerland",
+      "country": "Switzerland",
+      "tier": 2,
+      "cities": ["Zurich", "Geneva", "Basel", "Bern", "Lausanne", "Lucerne"]
+    },
+    {
+      "slug": "austria",
+      "country": "Austria",
+      "tier": 2,
+      "cities": ["Vienna", "Graz", "Linz", "Salzburg", "Innsbruck"]
+    },
+    {
+      "slug": "norway",
+      "country": "Norway",
+      "tier": 2,
+      "cities": ["Oslo", "Bergen", "Trondheim", "Stavanger"]
+    },
+    {
+      "slug": "denmark",
+      "country": "Denmark",
+      "tier": 2,
+      "cities": ["Copenhagen", "Aarhus", "Odense", "Aalborg"]
+    },
+    {
+      "slug": "finland",
+      "country": "Finland",
+      "tier": 2,
+      "cities": ["Helsinki", "Espoo", "Tampere", "Vantaa", "Oulu"]
+    },
+    {
+      "slug": "ireland",
+      "country": "Ireland",
+      "tier": 2,
+      "cities": ["Dublin", "Cork", "Limerick", "Galway", "Waterford"]
+    },
+    {
+      "slug": "portugal",
+      "country": "Portugal",
+      "tier": 2,
+      "cities": ["Lisbon", "Porto", "Vila Nova de Gaia", "Amadora", "Braga"]
+    },
+    {
+      "slug": "czech-republic",
+      "country": "Czech Republic",
+      "tier": 2,
+      "cities": ["Prague", "Brno", "Ostrava", "Plzen"]
+    }
+,
+    {
+      "slug": "japan",
+      "country": "Japan",
+      "tier": 2,
+      "cities": ["Tokyo", "Yokohama", "Osaka", "Nagoya", "Sapporo", "Kobe", "Kyoto", "Fukuoka"]
+    },
+    {
+      "slug": "south-korea",
+      "country": "South Korea",
+      "tier": 2,
+      "cities": ["Seoul", "Busan", "Incheon", "Daegu", "Daejeon", "Gwangju"]
+    },
+    {
+      "slug": "singapore",
+      "country": "Singapore",
+      "tier": 2,
+      "cities": ["Singapore"]
+    },
+    {
+      "slug": "malaysia",
+      "country": "Malaysia",
+      "tier": 2,
+      "cities": ["Kuala Lumpur", "George Town", "Ipoh", "Shah Alam", "Petaling Jaya"]
+    },
+    {
+      "slug": "uae",
+      "country": "United Arab Emirates",
+      "tier": 2,
+      "cities": ["Dubai", "Abu Dhabi", "Sharjah", "Al Ain", "Ajman", "Ras Al Khaimah", "Fujairah", "Umm Al Quwain"]
+    },
+    {
+      "slug": "saudi-arabia",
+      "country": "Saudi Arabia",
+      "tier": 2,
+      "cities": ["Riyadh", "Jeddah", "Mecca", "Medina", "Dammam", "Taif", "Tabuk", "Buraydah", "Khamis Mushait", "Abha", "Al Hofuf", "Khobar", "Yanbu"]
+    },
+    {
+      "slug": "qatar",
+      "country": "Qatar",
+      "tier": 2,
+      "cities": ["Doha", "Al Rayyan", "Umm Salal"]
+    },
+    {
+      "slug": "kuwait",
+      "country": "Kuwait",
+      "tier": 2,
+      "cities": ["Kuwait City", "Al Ahmadi", "Hawalli"]
+    },
+    {
+      "slug": "brazil",
+      "country": "Brazil",
+      "tier": 2,
+      "cities": ["Sao Paulo", "Rio de Janeiro", "Brasilia", "Salvador", "Fortaleza", "Belo Horizonte"]
+    },
+    {
+      "slug": "mexico",
+      "country": "Mexico",
+      "tier": 2,
+      "cities": ["Mexico City", "Guadalajara", "Monterrey", "Puebla", "Tijuana"]
+    },
+    {
+      "slug": "chile",
+      "country": "Chile",
+      "tier": 2,
+      "cities": ["Santiago", "Valparaiso", "Concepcion"]
+    },
+    {
+      "slug": "south-africa",
+      "country": "South Africa",
+      "tier": 2,
+      "cities": ["Johannesburg", "Cape Town", "Durban", "Pretoria", "Port Elizabeth"]
+    },
+    {
+      "slug": "pakistan",
+      "country": "Pakistan",
+      "tier": 2,
+      "cities": ["Gujrat", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Faisalabad"]
+    },
+    {
+      "slug": "new-zealand",
+      "country": "New Zealand",
+      "tier": 2,
+      "cities": ["Auckland", "Wellington", "Christchurch", "Hamilton", "Tauranga"]
+    }
+  ],
+  "priorityCities": [
+    { "country": "usa", "city": "New York" },
+    { "country": "usa", "city": "Los Angeles" },
+    { "country": "usa", "city": "Chicago" },
+    { "country": "uk", "city": "London" },
+    { "country": "uk", "city": "Manchester" },
+    { "country": "canada", "city": "Toronto" },
+    { "country": "canada", "city": "Vancouver" },
+    { "country": "australia", "city": "Sydney" },
+    { "country": "australia", "city": "Melbourne" },
+    { "country": "uae", "city": "Dubai" },
+    { "country": "uae", "city": "Abu Dhabi" },
+    { "country": "saudi-arabia", "city": "Riyadh" },
+    { "country": "germany", "city": "Berlin" },
+    { "country": "france", "city": "Paris" },
+    { "country": "netherlands", "city": "Amsterdam" },
+    { "country": "new-zealand", "city": "Auckland" },
+    { "country": "singapore", "city": "Singapore" },
+    { "country": "south-africa", "city": "Cape Town" },
+    { "country": "italy", "city": "Milan" },
+    { "country": "spain", "city": "Madrid" },
+    { "country": "russia", "city": "Moscow" },
+    { "country": "japan", "city": "Tokyo" },
+    { "country": "brazil", "city": "Sao Paulo" },
+    { "country": "mexico", "city": "Mexico City" },
+    { "country": "poland", "city": "Warsaw" },
+    { "country": "pakistan", "city": "Gujrat" }
+  ],
+  "localContexts": {
+    "usa": { "currency": "USD", "languages": "English", "timezone": "America/New_York", "timeDifference": "10–13 hours behind Pakistan, depending on the state" },
+    "uk": { "currency": "GBP", "languages": "English", "timezone": "Europe/London", "timeDifference": "4–5 hours behind Pakistan, depending on daylight saving" },
+    "canada": { "currency": "CAD", "languages": "English, French", "timezone": "America/Toronto", "timeDifference": "9–10 hours behind Pakistan, depending on the province" },
+    "germany": { "currency": "EUR", "languages": "German", "timezone": "Europe/Berlin", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving", "paymentMethods": ["Klarna"] },
+    "australia": { "currency": "AUD", "languages": "English", "timezone": "Australia/Sydney", "timeDifference": "4–6 hours ahead of Pakistan, depending on the state" },
+    "france": { "currency": "EUR", "languages": "French", "timezone": "Europe/Paris", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "italy": { "currency": "EUR", "languages": "Italian", "timezone": "Europe/Rome", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "spain": { "currency": "EUR", "languages": "Spanish", "timezone": "Europe/Madrid", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "netherlands": { "currency": "EUR", "languages": "Dutch, English", "timezone": "Europe/Amsterdam", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "sweden": { "currency": "SEK", "languages": "Swedish, English", "timezone": "Europe/Stockholm", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "russia": { "currency": "RUB", "languages": "Russian", "timezone": "Europe/Moscow", "timeDifference": "2 hours behind Pakistan" },
+    "belgium": { "currency": "EUR", "languages": "Dutch, French", "timezone": "Europe/Brussels", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "poland": { "currency": "PLN", "languages": "Polish", "timezone": "Europe/Warsaw", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "switzerland": { "currency": "CHF", "languages": "German, French, Italian", "timezone": "Europe/Zurich", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "austria": { "currency": "EUR", "languages": "German", "timezone": "Europe/Vienna", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "norway": { "currency": "NOK", "languages": "Norwegian", "timezone": "Europe/Oslo", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "denmark": { "currency": "DKK", "languages": "Danish", "timezone": "Europe/Copenhagen", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "finland": { "currency": "EUR", "languages": "Finnish, Swedish", "timezone": "Europe/Helsinki", "timeDifference": "2–3 hours behind Pakistan, depending on daylight saving" },
+    "ireland": { "currency": "EUR", "languages": "English, Irish", "timezone": "Europe/Dublin", "timeDifference": "4–5 hours behind Pakistan, depending on daylight saving" },
+    "portugal": { "currency": "EUR", "languages": "Portuguese", "timezone": "Europe/Lisbon", "timeDifference": "4–5 hours behind Pakistan, depending on daylight saving" },
+    "czech-republic": { "currency": "CZK", "languages": "Czech", "timezone": "Europe/Prague", "timeDifference": "3–4 hours behind Pakistan, depending on daylight saving" },
+    "japan": { "currency": "JPY", "languages": "Japanese", "timezone": "Asia/Tokyo", "timeDifference": "4 hours ahead of Pakistan" },
+    "south-korea": { "currency": "KRW", "languages": "Korean", "timezone": "Asia/Seoul", "timeDifference": "4 hours ahead of Pakistan" },
+    "singapore": { "currency": "SGD", "languages": "English", "timezone": "Asia/Singapore", "timeDifference": "3 hours ahead of Pakistan" },
+    "malaysia": { "currency": "MYR", "languages": "Malay, English", "timezone": "Asia/Kuala_Lumpur", "timeDifference": "3 hours ahead of Pakistan" },
+    "uae": { "currency": "AED", "languages": "Arabic, English", "timezone": "Asia/Dubai", "timeDifference": "1 hour behind Pakistan", "paymentMethods": ["Mada", "STC Pay", "Tabby", "cash on delivery"] },
+    "saudi-arabia": { "currency": "SAR", "languages": "Arabic, English", "timezone": "Asia/Riyadh", "timeDifference": "2 hours behind Pakistan", "paymentMethods": ["Mada", "STC Pay", "Tabby", "cash on delivery"] },
+    "qatar": { "currency": "QAR", "languages": "Arabic, English", "timezone": "Asia/Qatar", "timeDifference": "2 hours behind Pakistan", "paymentMethods": ["Mada", "STC Pay", "Tabby", "cash on delivery"] },
+    "kuwait": { "currency": "KWD", "languages": "Arabic, English", "timezone": "Asia/Kuwait", "timeDifference": "2 hours behind Pakistan", "paymentMethods": ["Mada", "STC Pay", "Tabby", "cash on delivery"] },
+    "brazil": { "currency": "BRL", "languages": "Portuguese", "timezone": "America/Sao_Paulo", "timeDifference": "8 hours behind Pakistan" },
+    "mexico": { "currency": "MXN", "languages": "Spanish", "timezone": "America/Mexico_City", "timeDifference": "11 hours behind Pakistan" },
+    "chile": { "currency": "CLP", "languages": "Spanish", "timezone": "America/Santiago", "timeDifference": "8–9 hours behind Pakistan, depending on daylight saving" },
+    "south-africa": { "currency": "ZAR", "languages": "English", "timezone": "Africa/Johannesburg", "timeDifference": "3 hours behind Pakistan" },
+    "pakistan": { "currency": "PKR", "languages": "Urdu, English", "timezone": "Asia/Karachi", "timeDifference": "Same time as Pakistan", "paymentMethods": ["JazzCash", "EasyPaisa", "cash on delivery"] },
+    "new-zealand": { "currency": "NZD", "languages": "English", "timezone": "Pacific/Auckland", "timeDifference": "7–8 hours ahead of Pakistan, depending on daylight saving" }
+  }
+}

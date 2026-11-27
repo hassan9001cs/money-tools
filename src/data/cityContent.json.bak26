@@ -1,0 +1,470 @@
+{
+  "usa/new-york": {
+    "city": "New York",
+    "country": "United States",
+    "currency": "USD",
+    "currencyName": "US dollar",
+    "currencySymbol": "$",
+    "usdRate": 1,
+    "rateDate": "26 November 2026",
+    "rateSource": "US dollar — no conversion needed",
+    "timezone": "Eastern Time (America/New_York)",
+    "taxLine": "The US taxes federal income in seven progressive brackets from 10% to 37%, after a standard deduction of $16,100 for single filers in 2026.",
+    "notes": [
+      "New York runs on Eastern Time (America/New_York), and the local currency is the US dollar (USD).",
+      "New York State and New York City charge their own income taxes on top of federal tax, so take-home pay here is lower than in US states with no state income tax. The city is the country's financial capital, and most professional salaries are paid every two weeks."
+    ],
+    "gpaNote": "The 4.0 GPA scale is the standard in the United States — this calculator is built for it.",
+    "salaryExample": 75000
+  },
+  "usa/los-angeles": {
+    "city": "Los Angeles",
+    "country": "United States",
+    "currency": "USD",
+    "currencyName": "US dollar",
+    "currencySymbol": "$",
+    "usdRate": 1,
+    "rateDate": "26 November 2026",
+    "rateSource": "US dollar — no conversion needed",
+    "timezone": "Pacific Time (America/Los_Angeles)",
+    "taxLine": "The US taxes federal income in seven progressive brackets from 10% to 37%, after a standard deduction of $16,100 for single filers in 2026.",
+    "notes": [
+      "Los Angeles runs on Pacific Time (America/Los_Angeles), and the local currency is the US dollar (USD).",
+      "California charges its own state income tax on top of federal tax, with rates among the highest of any US state. Los Angeles is a major centre for entertainment, tech and trade, and most professional salaries are paid every two weeks."
+    ],
+    "gpaNote": "The 4.0 GPA scale is the standard in the United States — this calculator is built for it.",
+    "salaryExample": 70000
+  },
+  "usa/chicago": {
+    "city": "Chicago",
+    "country": "United States",
+    "currency": "USD",
+    "currencyName": "US dollar",
+    "currencySymbol": "$",
+    "usdRate": 1,
+    "rateDate": "26 November 2026",
+    "rateSource": "US dollar — no conversion needed",
+    "timezone": "Central Time (America/Chicago)",
+    "taxLine": "The US taxes federal income in seven progressive brackets from 10% to 37%, after a standard deduction of $16,100 for single filers in 2026.",
+    "notes": [
+      "Chicago runs on Central Time (America/Chicago), and the local currency is the US dollar (USD).",
+      "Illinois charges a flat 4.95% state income tax on top of federal tax. Chicago is the financial and trading centre of the US Midwest, and most professional salaries are paid every two weeks."
+    ],
+    "gpaNote": "The 4.0 GPA scale is the standard in the United States — this calculator is built for it.",
+    "salaryExample": 65000
+  },
+  "uk/london": {
+    "city": "London",
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "currencyName": "pound sterling",
+    "currencySymbol": "£",
+    "usdRate": 0.7631,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Greenwich Mean Time in winter, British Summer Time in summer (Europe/London)",
+    "taxLine": "The UK taxes income in bands after a £12,570 personal allowance — 20% basic rate, 40% higher rate and 45% additional rate in 2026/27.",
+    "notes": [
+      "London runs on Greenwich Mean Time in winter and British Summer Time in summer (Europe/London), and the local currency is the pound sterling (GBP).",
+      "London is the UK's financial centre, and pay here runs higher than the UK average — but so does the cost of living. Most UK salaries are paid monthly, with tax deducted by the employer through PAYE."
+    ],
+    "gpaNote": "UK universities do not use GPA — degrees are classified as First, Upper Second (2:1), Lower Second (2:2) or Third. Use this calculator to convert your marks to the 4.0 scale that US universities ask for.",
+    "salaryExample": 40000
+  },
+  "uk/manchester": {
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "currencyName": "pound sterling",
+    "currencySymbol": "£",
+    "usdRate": 0.7631,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Greenwich Mean Time in winter, British Summer Time in summer (Europe/London)",
+    "taxLine": "The UK taxes income in bands after a £12,570 personal allowance — 20% basic rate, 40% higher rate and 45% additional rate in 2026/27.",
+    "notes": [
+      "Manchester runs on Greenwich Mean Time in winter and British Summer Time in summer (Europe/London), and the local currency is the pound sterling (GBP).",
+      "Manchester has become one of the UK's fastest-growing tech and media hubs, centred on MediaCityUK, with pay and living costs below London's. Tax works the same as everywhere in the UK — it is deducted by the employer through PAYE."
+    ],
+    "gpaNote": "UK universities do not use GPA — degrees are classified as First, Upper Second (2:1), Lower Second (2:2) or Third. Use this calculator to convert your marks to the 4.0 scale that US universities ask for.",
+    "salaryExample": 35000
+  },
+  "canada/toronto": {
+    "city": "Toronto",
+    "country": "Canada",
+    "currency": "CAD",
+    "currencyName": "Canadian dollar",
+    "currencySymbol": "C$",
+    "usdRate": 1.423,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Eastern Time (America/Toronto)",
+    "taxLine": "Canada taxes income federally in five bands from 14% to 33%, with provincial tax charged on top.",
+    "notes": [
+      "Toronto runs on Eastern Time (America/Toronto), and the local currency is the Canadian dollar (CAD).",
+      "Toronto is Canada's financial centre. Ontario charges provincial tax on top of federal tax, and most salaries are paid every two weeks."
+    ],
+    "gpaNote": "Canadian universities commonly use a 4.0 or 4.33 GPA scale, so this calculator works directly — check whether your university uses 4.0 or 4.33.",
+    "salaryExample": 70000
+  },
+  "canada/vancouver": {
+    "city": "Vancouver",
+    "country": "Canada",
+    "currency": "CAD",
+    "currencyName": "Canadian dollar",
+    "currencySymbol": "C$",
+    "usdRate": 1.423,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Pacific Time (America/Vancouver)",
+    "taxLine": "Canada taxes income federally in five bands from 14% to 33%, with provincial tax charged on top.",
+    "notes": [
+      "Vancouver runs on Pacific Time (America/Vancouver), and the local currency is the Canadian dollar (CAD).",
+      "Vancouver is a major Pacific port and tech hub. British Columbia charges provincial tax on top of federal tax, and most salaries are paid every two weeks."
+    ],
+    "gpaNote": "Canadian universities commonly use a 4.0 or 4.33 GPA scale, so this calculator works directly — check whether your university uses 4.0 or 4.33.",
+    "salaryExample": 65000
+  },
+  "australia/sydney": {
+    "city": "Sydney",
+    "country": "Australia",
+    "currency": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "A$",
+    "usdRate": 1.507,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Australian Eastern Time (Australia/Sydney)",
+    "taxLine": "Australia taxes residents progressively from 0% on the first A$18,200 to 45% on income over A$190,000, plus a 2% Medicare levy.",
+    "notes": [
+      "Sydney runs on Australian Eastern Time (Australia/Sydney), and the local currency is the Australian dollar (AUD).",
+      "Sydney is Australia's financial centre. Most salaries are paid fortnightly, and tax is deducted by the employer under PAYG withholding."
+    ],
+    "gpaNote": "Many Australian universities report GPA on a 7-point scale. Use this calculator for the 4.0 scale that US and Canadian universities ask for.",
+    "salaryExample": 90000
+  },
+  "australia/melbourne": {
+    "city": "Melbourne",
+    "country": "Australia",
+    "currency": "AUD",
+    "currencyName": "Australian dollar",
+    "currencySymbol": "A$",
+    "usdRate": 1.507,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Australian Eastern Time (Australia/Melbourne)",
+    "taxLine": "Australia taxes residents progressively from 0% on the first A$18,200 to 45% on income over A$190,000, plus a 2% Medicare levy.",
+    "notes": [
+      "Melbourne runs on Australian Eastern Time (Australia/Melbourne), and the local currency is the Australian dollar (AUD).",
+      "Melbourne is Australia's cultural and education capital, with a large professional services sector. Pay is usually fortnightly, with tax deducted by the employer under PAYG withholding."
+    ],
+    "gpaNote": "Many Australian universities report GPA on a 7-point scale. Use this calculator for the 4.0 scale that US and Canadian universities ask for.",
+    "salaryExample": 85000
+  },
+  "uae/dubai": {
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "currency": "AED",
+    "currencyName": "UAE dirham",
+    "currencySymbol": "AED ",
+    "usdRate": 3.6725,
+    "rateDate": "26 November 2026",
+    "rateSource": "Central Bank of the UAE — dirham pegged to the US dollar at 3.6725 since 1997",
+    "timezone": "Gulf Standard Time, UTC+4 (Asia/Dubai)",
+    "taxLine": "The UAE levies no personal income tax on salaries.",
+    "notes": [
+      "Dubai runs on Gulf Standard Time, UTC+4 (Asia/Dubai), and the local currency is the UAE dirham (AED), pegged to the US dollar at 3.6725.",
+      "Dubai is the UAE's business and tourism hub, and many professionals work in free zones. Salaries are usually paid monthly, and with no personal income tax, gross pay is take-home pay."
+    ],
+    "gpaNote": "Universities in the UAE commonly use the 4.0 GPA scale, so this calculator works directly.",
+    "salaryExample": 180000
+  },
+  "uae/abu-dhabi": {
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "currency": "AED",
+    "currencyName": "UAE dirham",
+    "currencySymbol": "AED ",
+    "usdRate": 3.6725,
+    "rateDate": "26 November 2026",
+    "rateSource": "Central Bank of the UAE — dirham pegged to the US dollar at 3.6725 since 1997",
+    "timezone": "Gulf Standard Time, UTC+4 (Asia/Dubai)",
+    "taxLine": "The UAE levies no personal income tax on salaries.",
+    "notes": [
+      "Abu Dhabi runs on Gulf Standard Time, UTC+4 (Asia/Dubai), and the local currency is the UAE dirham (AED), pegged to the US dollar at 3.6725.",
+      "Abu Dhabi is the UAE's capital and the centre of its energy industry, as well as a growing finance hub. Salaries are usually paid monthly, and there is no personal income tax."
+    ],
+    "gpaNote": "Universities in the UAE commonly use the 4.0 GPA scale, so this calculator works directly.",
+    "salaryExample": 170000
+  },
+  "saudi-arabia/riyadh": {
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "currency": "SAR",
+    "currencyName": "Saudi riyal",
+    "currencySymbol": "SAR ",
+    "usdRate": 3.75,
+    "rateDate": "26 November 2026",
+    "rateSource": "Saudi Central Bank (SAMA) — riyal pegged to the US dollar at 3.75 since 1986",
+    "timezone": "Arabia Standard Time, UTC+3 (Asia/Riyadh)",
+    "taxLine": "Saudi Arabia levies no personal income tax on salaries or wages, for citizens and expatriates alike.",
+    "notes": [
+      "Riyadh runs on Arabia Standard Time, UTC+3 (Asia/Riyadh), and the local currency is the Saudi riyal (SAR), pegged to the US dollar at 3.75.",
+      "Riyadh is Saudi Arabia's capital and business centre. Salaries are usually paid monthly. Saudi nationals pay Zakat on qualifying wealth instead of income tax — the Zakat calculator on this page works out 2.5% on cash, gold, silver and business assets."
+    ],
+    "gpaNote": "Saudi universities commonly use a 5.0 GPA scale. Use this calculator to convert to the 4.0 scale US universities ask for.",
+    "salaryExample": 150000
+  },
+  "germany/berlin": {
+    "city": "Berlin",
+    "country": "Germany",
+    "currency": "EUR",
+    "currencyName": "euro",
+    "currencySymbol": "€",
+    "usdRate": 0.9112,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Berlin)",
+    "taxLine": "Germany taxes income progressively, with the first €12,348 tax-free in 2026 and rates rising from 14% to a top rate of 45%.",
+    "notes": [
+      "Berlin runs on Central European Time (Europe/Berlin), and the local currency is the euro (EUR).",
+      "Berlin is Germany's startup capital. Salaries are usually paid monthly, and tax and social insurance are deducted by the employer."
+    ],
+    "gpaNote": "German universities grade from 1.0 (best) to 5.0 (fail). Use this calculator to convert German grades to the 4.0 scale US universities ask for.",
+    "salaryExample": 55000
+  },
+  "france/paris": {
+    "city": "Paris",
+    "country": "France",
+    "currency": "EUR",
+    "currencyName": "euro",
+    "currencySymbol": "€",
+    "usdRate": 0.9112,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Paris)",
+    "taxLine": "France taxes household income in five progressive bands from 0% to 45%.",
+    "notes": [
+      "Paris runs on Central European Time (Europe/Paris), and the local currency is the euro (EUR).",
+      "Paris is France's economic centre. Salaries are usually paid monthly, and income tax is now deducted at source by the employer."
+    ],
+    "gpaNote": "French universities usually mark out of 20. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 45000
+  },
+  "netherlands/amsterdam": {
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "currency": "EUR",
+    "currencyName": "euro",
+    "currencySymbol": "€",
+    "usdRate": 0.9112,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Amsterdam)",
+    "taxLine": "The Netherlands taxes work income in bands up to 49.50%, with social insurance included in the first band.",
+    "notes": [
+      "Amsterdam runs on Central European Time (Europe/Amsterdam), and the local currency is the euro (EUR).",
+      "Amsterdam is the Netherlands' commercial capital and a hub for international companies. Salaries are usually paid monthly, and many employers pay an annual holiday allowance on top of salary."
+    ],
+    "gpaNote": "Dutch universities usually mark out of 10. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 50000
+  },
+  "new-zealand/auckland": {
+    "city": "Auckland",
+    "country": "New Zealand",
+    "currency": "NZD",
+    "currencyName": "New Zealand dollar",
+    "currencySymbol": "NZ$",
+    "usdRate": 1.825,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "New Zealand Time, UTC+12 in winter and UTC+13 in summer (Pacific/Auckland)",
+    "taxLine": "New Zealand taxes income in five progressive bands from 10.5% to 39%, collected through PAYE.",
+    "notes": [
+      "Auckland runs on New Zealand Time, UTC+12 in winter and UTC+13 in summer (Pacific/Auckland), and the local currency is the New Zealand dollar (NZD).",
+      "Auckland is New Zealand's largest city and business centre. Salaries are usually paid fortnightly, with tax deducted by the employer through PAYE."
+    ],
+    "gpaNote": "New Zealand universities commonly use a 9-point GPA scale (A+ = 9). Use this calculator to convert to the 4.0 scale US universities ask for.",
+    "salaryExample": 80000
+  },
+  "singapore/singapore": {
+    "city": "Singapore",
+    "country": "Singapore",
+    "currency": "SGD",
+    "currencyName": "Singapore dollar",
+    "currencySymbol": "S$",
+    "usdRate": 1.29,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Singapore Time, UTC+8 (Asia/Singapore)",
+    "taxLine": "Singapore taxes tax residents progressively from 0% on the first S$20,000 to a top rate of 24% on chargeable income above S$1 million.",
+    "notes": [
+      "Singapore runs on Singapore Time, UTC+8 (Asia/Singapore), and the local currency is the Singapore dollar (SGD).",
+      "Singapore is a global financial centre. Salaries are usually paid monthly, and the city-state has no tax on capital gains."
+    ],
+    "gpaNote": "Singaporean universities commonly use a 5.0 GPA scale. Use this calculator to convert to the 4.0 scale US universities ask for.",
+    "salaryExample": 72000
+  },
+  "south-africa/cape-town": {
+    "city": "Cape Town",
+    "country": "South Africa",
+    "currency": "ZAR",
+    "currencyName": "South African rand",
+    "currencySymbol": "R",
+    "usdRate": 17.55,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "South African Standard Time, UTC+2 (Africa/Johannesburg)",
+    "taxLine": "South Africa taxes personal income in seven bands from 18% to 45%, with no tax below R99,000 a year for under-65s in 2026/27.",
+    "notes": [
+      "Cape Town runs on South African Standard Time, UTC+2 (Africa/Johannesburg), and the local currency is the South African rand (ZAR).",
+      "Cape Town is South Africa's legislative capital and a growing tech hub. Salaries are usually paid monthly, with tax deducted by the employer through PAYE."
+    ],
+    "gpaNote": "South African universities usually mark as percentages. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 400000
+  },
+  "italy/milan": {
+    "city": "Milan",
+    "country": "Italy",
+    "currency": "EUR",
+    "currencyName": "euro",
+    "currencySymbol": "€",
+    "usdRate": 0.9112,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Rome)",
+    "taxLine": "Italy taxes personal income (IRPEF) in three bands — 23%, 33% and 43% — with regional and municipal surtaxes on top.",
+    "notes": [
+      "Milan runs on Central European Time (Europe/Rome), and the local currency is the euro (EUR).",
+      "Milan is Italy's financial and fashion capital. Salaries are usually paid monthly, with tax deducted at source."
+    ],
+    "gpaNote": "Italian universities usually mark out of 30. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 40000
+  },
+  "spain/madrid": {
+    "city": "Madrid",
+    "country": "Spain",
+    "currency": "EUR",
+    "currencyName": "euro",
+    "currencySymbol": "€",
+    "usdRate": 0.9112,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Madrid)",
+    "taxLine": "Spain taxes income progressively, with combined national and regional rates of roughly 19% to 47%.",
+    "notes": [
+      "Madrid runs on Central European Time (Europe/Madrid), and the local currency is the euro (EUR).",
+      "Madrid is Spain's capital and financial centre. Salaries are usually paid monthly — traditionally in 14 payments a year, including two extra payments."
+    ],
+    "gpaNote": "Spanish universities usually mark out of 10. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 38000
+  },
+  "russia/moscow": {
+    "city": "Moscow",
+    "country": "Russia",
+    "currency": "RUB",
+    "currencyName": "Russian ruble",
+    "currencySymbol": "₽",
+    "usdRate": 82.31,
+    "rateDate": "26 November 2026",
+    "rateSource": "Central Bank of Russia official rate",
+    "timezone": "Moscow Time, UTC+3 (Europe/Moscow)",
+    "taxLine": "Russia taxes residents' income in five progressive bands from 13% to 22%.",
+    "notes": [
+      "Moscow runs on Moscow Time, UTC+3 (Europe/Moscow), and the local currency is the Russian ruble (RUB).",
+      "Moscow is Russia's financial centre. Salaries are usually paid twice a month, and employers deduct income tax at source."
+    ],
+    "gpaNote": "Russian universities traditionally use a 5-point scale (5 is best). Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 1200000
+  },
+  "japan/tokyo": {
+    "city": "Tokyo",
+    "country": "Japan",
+    "currency": "JPY",
+    "currencyName": "Japanese yen",
+    "currencySymbol": "¥",
+    "usdRate": 159.3,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Japan Standard Time, UTC+9 (Asia/Tokyo)",
+    "taxLine": "Japan taxes national income in seven progressive bands from 5% to 45%, plus a 2.1% reconstruction surtax and roughly 10% local resident tax.",
+    "notes": [
+      "Tokyo runs on Japan Standard Time, UTC+9 (Asia/Tokyo), and the local currency is the Japanese yen (JPY).",
+      "Tokyo is Japan's financial centre and the world's largest metropolitan economy. Salaries are usually paid monthly, with tax deducted at source — and many employers pay summer and winter bonuses."
+    ],
+    "gpaNote": "Many Japanese universities now use a 4.0 GPA scale; others use 4.3. Check which scale your university uses before converting.",
+    "salaryExample": 6000000
+  },
+  "brazil/sao-paulo": {
+    "city": "Sao Paulo",
+    "country": "Brazil",
+    "currency": "BRL",
+    "currencyName": "Brazilian real",
+    "currencySymbol": "R$",
+    "usdRate": 5.766,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Brasília Time, UTC−3 (America/Sao_Paulo)",
+    "taxLine": "Brazil taxes personal income in five progressive bands from 0% to 27.5%.",
+    "notes": [
+      "São Paulo runs on Brasília Time, UTC−3 (America/Sao_Paulo), and the local currency is the Brazilian real (BRL).",
+      "São Paulo is Brazil's financial centre. Salaries are usually paid monthly, and the 13th salary — an extra month's pay at the end of the year — is required by law."
+    ],
+    "gpaNote": "Brazilian universities usually mark out of 10. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 90000
+  },
+  "mexico/mexico-city": {
+    "city": "Mexico City",
+    "country": "Mexico",
+    "currency": "MXN",
+    "currencyName": "Mexican peso",
+    "currencySymbol": "Mex$",
+    "usdRate": 19.67,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central Time, UTC−6 (America/Mexico_City)",
+    "taxLine": "Mexico taxes personal income in 11 progressive bands from 1.92% to 35%.",
+    "notes": [
+      "Mexico City runs on Central Time, UTC−6 (America/Mexico_City), and the local currency is the Mexican peso (MXN).",
+      "Mexico City is the country's economic and political centre. Salaries are usually paid fortnightly, and employers must pay an annual Christmas bonus (aguinaldo) of at least 15 days' pay."
+    ],
+    "gpaNote": "Mexican universities usually mark out of 10. Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 420000
+  },
+  "poland/warsaw": {
+    "city": "Warsaw",
+    "country": "Poland",
+    "currency": "PLN",
+    "currencyName": "Polish zloty",
+    "currencySymbol": "zł",
+    "usdRate": 4.085,
+    "rateDate": "26 November 2026",
+    "rateSource": "ECB euro foreign exchange reference rates",
+    "timezone": "Central European Time (Europe/Warsaw)",
+    "taxLine": "Poland taxes personal income at 12% up to PLN 120,000 and 32% above it, with the first PLN 30,000 effectively tax-free.",
+    "notes": [
+      "Warsaw runs on Central European Time (Europe/Warsaw), and the local currency is the Polish zloty (PLN).",
+      "Warsaw is Poland's capital and financial centre. Salaries are usually paid monthly, with tax deducted by the employer."
+    ],
+    "gpaNote": "Polish universities usually mark on a 2–5 scale (5 is best). Use this calculator to convert your marks to the 4.0 scale US universities ask for.",
+    "salaryExample": 96000
+  },
+  "pakistan/gujrat": {
+    "city": "Gujrat",
+    "country": "Pakistan",
+    "currency": "PKR",
+    "currencyName": "Pakistani rupee",
+    "currencySymbol": "Rs ",
+    "usdRate": 276.5,
+    "rateDate": "26 November 2026",
+    "rateSource": "State Bank of Pakistan M2M revaluation rate",
+    "timezone": "Pakistan Standard Time, UTC+5 (Asia/Karachi)",
+    "taxLine": "Pakistan taxes salaries in progressive slabs from 0% to 35%, with annual income up to Rs 600,000 tax-free.",
+    "notes": [
+      "Gujrat runs on Pakistan Standard Time, UTC+5 (Asia/Karachi), and the local currency is the Pakistani rupee (PKR).",
+      "Gujrat is a manufacturing city in Punjab, known for ceramics, electric fans and furniture. Many local businesses are small workshops and family firms, and freelancers here are often paid through JazzCash, EasyPaisa or bank transfer."
+    ],
+    "gpaNote": "Pakistani universities commonly use a 4.0 CGPA scale, so this calculator works directly — check whether your university uses 4.0.",
+    "salaryExample": 2400000
+  }
+}

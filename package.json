@@ -1,0 +1,24 @@
+{
+  "name": "adsense-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interest-free freelance and small-business money tools — static Next.js site for GitHub Pages",
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/generate-sitemap.mjs && next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "next": "^15.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://example.com/sitemap-en.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-de.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-fr.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-es.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-it.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-pt.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+  <sitemap><loc>https://example.com/sitemap-ar.xml</loc><lastmod>2026-11-27</lastmod></sitemap>
+</sitemapindex>

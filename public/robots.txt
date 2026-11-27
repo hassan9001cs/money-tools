@@ -1,0 +1,8 @@
+# Build phase: keep Google out until the custom domain is attached.
+# TODO (before AdSense / before launch): replace this file with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://YOUR-CUSTOM-DOMAIN/sitemap.xml
+# and remove the noindex meta tag in src/app/layout.tsx.
+User-agent: *
+Disallow: /

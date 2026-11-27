@@ -1,0 +1,37 @@
+# Money Tools
+
+> Free, interest-free money calculators for freelancers and small businesses. No sign-up, no account, nothing uploaded.
+
+<!-- TODO (before launch): replace https://example.com with the real custom domain. -->
+
+## Home
+
+- [Money Tools](https://example.com/en/)
+
+## Calculators
+
+- [Salary to Hourly Calculator](https://example.com/en/salary-to-hourly/)
+- [Freelance Hourly Rate Calculator](https://example.com/en/freelance-hourly-rate/)
+- [Self-Employment Tax Calculator 2026](https://example.com/en/self-employment-tax-calculator/)
+- [Paycheck Calculator](https://example.com/en/paycheck-calculator/)
+- [Invoice Generator](https://example.com/en/invoice-generator/)
+- [Break-Even Calculator](https://example.com/en/break-even-calculator/)
+- [Profit Margin Calculator](https://example.com/en/profit-margin-calculator/)
+- [Zakat Calculator](https://example.com/en/zakat-calculator/)
+- [Percentage Calculator](https://example.com/en/percentage-calculator/)
+- [GPA Calculator](https://example.com/en/gpa-calculator/)
+
+## Locations
+
+- [Locations hub — calculators by city and country](https://example.com/en/locations/)
+
+## About
+
+- [About](https://example.com/en/about/)
+- [Privacy Policy](https://example.com/en/privacy/)
+- [Terms](https://example.com/en/terms/)
+- [Contact](https://example.com/en/contact/)
+
+## Full listing
+
+- [llms-full.txt](https://example.com/llms-full.txt) — every tool with a one-line description, plus the locations coverage.
